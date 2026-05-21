@@ -1,22 +1,141 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Academic Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Homepage</title>
+    <style>
+        /* Classic Academic Minimalist Styling */
+        body {
+            font-family: "Times New Roman", Times, serif;
+            line-height: 1.5;
+            color: #000;
+            background-color: #fff;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        a {
+            color: #0000EE;
+            text-decoration: underline;
+        }
+
+        a:visited {
+            color: #551A8B;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #ccc;
+            margin: 20px 0;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            font-size: 1.3em;
+            margin-top: 30px;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed #999;
+            padding-bottom: 3px;
+        }
+
+        /* Two-column layout for Header + Photo */
+        .profile-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .profile-text {
+            flex: 1;
+        }
+
+        .profile-photo {
+            flex-shrink: 0;
+            text-align: right;
+        }
+
+        /* Styled to look like a standard academic headshot placeholder */
+        .profile-photo img {
+            width: 150px;
+            height: auto;
+            border: 1px solid #999;
+            padding: 2px;
+            background: #fafafa;
+        }
+
+        /* List styling */
+        ul {
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        .date {
+            font-weight: bold;
+            display: inline-block;
+            width: 90px;
+        }
+    </style>
 </head>
 <body>
-  <h1>Tommy Alan Ravelojoelitafika</h1>
-  <p>MSc Student in Mathematics</p>
 
-  <h2>Research interset</h2>
-  <ul>
-    <li>Number Theory</li>
-    <li>Algebraic Geometry</li>
-    <li>Algebraic Coding Theory</li>
-    <li>Cryptograpthy</li>
-    <li>Computer science</li>
-  </ul>
+    <header class="profile-container">
+        <div class="profile-text">
+            <h1>Tommy Alan Ravelojoelitafika</h1>
+            <p>
+                Master Student in Mathematics <br>
+                <a href="mailto:your.email@university.edu">your.email@university.edu</a>
+            </p>
+            <p>
+                African institue for Mathematical Sciences South Africa<br>
+                Stellenbosch Universcity<br>
+                University of Antananarivo<br>  
+            </p>
+        </div>
+        
+        <div class="profile-photo">
+            <img src="photo.jpg" alt="Profile Photo" width="150">
+        </div>
+    </header>
 
-  <h2>Papers</h2>
-  <p>Coming soon...</p>
+    <hr>
+
+    <section>
+        <h2>Interests</h2>
+        <p>Number Theory , Algebra , Arithemtic Geometry , Cryptography , Algebraic Coding Theory , Theorical Computer Science</p>
+    </section>
+
+    <section>
+        <h2>Preprints</h2>
+        <ul>
+            <li>
+                <strong>Coming Soon</strong> (with Co-author Name), 
+                <em>Journal of Mathematics</em>, Vol. 12, 2026. 
+                [<a href="#">arXiv</a>] [<a href="#">Journal</a>]
+            </li>
+            <li>
+                
+            </li>
+        </ul>
+    </section>
+<!--
+    <section>
+        <h2>Teaching</h2>
+        <ul>
+            <li><span class="date">Spring 2026:</span> Advanced Algebra II</li>
+            <li><span class="date">Fall 2025:</span> Linear Algebra I</li>
+        </ul>
+    </section>
+-->
 </body>
 </html>
